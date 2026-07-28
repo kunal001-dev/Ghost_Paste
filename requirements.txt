@@ -1,0 +1,8 @@
+# ==========================================
+# Ghost Paste v1.0
+# Required Python Packages
+# ==========================================
+
+pyautogui>=0.9.54
+keyboard>=0.13.5
+pyperclip>=1.9.0
